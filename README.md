@@ -32,6 +32,7 @@ This repository publishes prebuilt firmware images only — no source code.
 | FLYINGRCF4WINGMINI | FLYINGRCF4WINGMINIQ_ctrace15.bin FLYINGRCF4WINGMINIQ_r0.bin FLYINGRCF4WINGMINIQ_r67.bin |
 | MATEKF411WING | MATEKF411WINGQ_r0.bin |
 | SPEEDYBEEF405WING | SPEEDYBEEF405WINGQ_r0.bin |
+| SUPERSF4 | SUPERSF4Q_r0.bin |
 | UAVXF4V3 | UAVXF4V3Q_r0.bin |
 | UAVXF4V4 | UAVXF4V4Q_r0.bin |
 
@@ -50,7 +51,7 @@ Load a prebuilt image either:
 ## Supported boards
 
 UAVXF4V3 / UAVXF4V4, DevEBox F4, SpeedyBee F405 Wing, FlyingRC F4 Wing Mini,
-Blueberry F405, MatekF411Wing.
+Blueberry F405, MatekF411Wing, Discovery F4, SuperSF4.
 
 ## History
 
